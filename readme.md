@@ -100,14 +100,3 @@ Affiche une comparaison entre :
 - ⚡ Temps d'exécution **parallèle (Smax)**
 - 📉 Gain de temps obtenu
 
----
-
-## 👥 Auteurs
-
-Projet réalisé en binôme dans le cadre d'un cours de **systèmes parallèles et concurrents**.
-
----
-
-## 📄 Licence
-
-Ce projet est à usage éducatif.
